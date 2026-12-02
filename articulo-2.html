@@ -1,101 +1,190 @@
 <!DOCTYPE html>
 <html lang="es">
-    <!---Esto es un comentario-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Blog personal sobre datos curiosos">
-    <title>Animales, "Buenos"?</title>
+
+    <meta name="description"
+        content="Galería fotográfica y audiovisual de los proyectos profesionales de Ruth Mantilla.">
+
+    <meta name="author" content="Ruth Mantilla">
+
+    <title>Multimedia | Ruth Mantilla</title>
+
     <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
+
+    <!-- ENCABEZADO -->
     <header>
-        <h1>Blog de Ruth </h1>
-        <p>Hola!! acompáñame a conocer más sobre el mundo en que vivimos sin dejar de divertirse</p>
-        <nav>
+        <h1>Ruth Mantilla</h1>
+        <p>Marketing Digital | Creación de Contenido | Comunicación</p>
+
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="articulo-1.html">Artículo 1</a></li>
-                <li><a href="articulo-2.html" class="activo">Artículo 2</a></li>
-                <li><a href="sobre-mi.html">Sobre mi</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="articulo-1.html">Proyectos</a></li>
+                <li>
+                    <a href="articulo-2.html" class="activo"
+                       aria-current="page">Multimedia</a>
+                </li>
                 <li><a href="contacto.html">Contacto</a></li>
-
             </ul>
         </nav>
     </header>
- <main>
-    <article>
-        <h2>Animales, "Buenos"?</h2>
 
-        <p>
-            Publicado el 
-            <time datetime="2026-10-30">30 de octubre de 2026</time>
-            por Ruth Mantilla
-        </p>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
 
-        <img src="img/articulo-2.jpeg" 
-             alt="Delfín, uno de los animales más sádicos del mumdo" 
-             >
+        <!-- INTRODUCCIÓN -->
+        <section class="experiencia-inicio">
 
-        <p>Los delfines, conocidos por su inteligencia, simpatía y eterna sonrisa, esconden una faceta que pocas personas imaginan. Detrás de sus saltos y juegos existe un mundo de comportamientos extraños, agresivos y, en ocasiones, bastante perturbadores. Prepárate para descubrir por qué estos simpáticos habitantes del océano no son precisamente los angelitos que todos imaginamos.</p>
+            <p class="etiqueta">MI TRABAJO EN IMÁGENES</p>
 
-        <h3>Pasos para que se te vaya el "amor" por los delfines.</h3>
+            <h2>Galería multimedia</h2>
 
-        <ol>
-            <li>Conoce su inteligencia:</li>
             <p>
-                Los delfines poseen una gran capacidad de aprendizaje, comunicación y resolución de problemas, pero también pueden utilizar estas habilidades en comportamientos agresivos.
+                Las imágenes y videos permiten contar historias
+                de una manera diferente. En esta sección comparto
+                una selección de contenido visual relacionado con
+                mis experiencias en marketing digital, creación
+                de contenido y comunicación audiovisual.
             </p>
-            <li>Descubre sus comportamientos extraños:</li>
+
+        </section>
+
+
+        <!-- GALERÍA FOTOGRÁFICA -->
+        <section class="experiencia-inicio">
+
+            <h2>Galería fotográfica</h2>
+
             <p>
-                Algunas especies presentan conductas como agresiones entre individuos, acoso y comportamientos sociales que pueden resultar sorprendentes.
+                Una recopilación visual de algunos de los proyectos
+                y actividades en los que he participado.
             </p>
-            <li>Mira más allá de su apariencia:</li>
+
+            <div class="galeria-multimedia">
+
+                <figure>
+                    <img src="img/monica-alexandra.jpg"
+                         alt="Contenido y trabajo realizado para Mónica Alexandra">
+
+                    <figcaption>
+                        Gestión de redes sociales y comunicación artística.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/rollingas-pusuqui.jpg"
+                         alt="Contenido digital de Las Rollingas de Pusuquí">
+
+                    <figcaption>
+                        Creación de contenido para Las Rollingas de Pusuquí.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/campana-marca.jpg"
+                         alt="Participación en una campaña publicitaria">
+
+                    <figcaption>
+                        Participación como imagen de marca.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/archivo-historico.jpg"
+                         alt="Actividades de digitalización en el Archivo Histórico Nacional">
+
+                    <figcaption>
+                        Digitalización y comunicación institucional.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEOS -->
+        <section class="experiencia-inicio">
+
+            <h2>Producción audiovisual</h2>
+
             <p>
-                Investiga cómo sus interacciones demuestran que, aunque sean animales inteligentes y sociables, no siempre tienen comportamientos amigables.
+                También he participado en la grabación y edición
+                de contenido audiovisual para diferentes proyectos.
+                Aquí se presentan algunas muestras de ese trabajo.
             </p>
-        </ol>
 
-        <h3>Comparativa entre especies de delfines.</h3>
+            <div class="videos-multimedia">
 
-        <table>
-            <caption>Especies de delfines: </caption>
+                <figure>
+                    <video controls preload="metadata"
+                           poster="img/rollingas-pusuqui.jpg">
 
-            <thead>
-                <tr>
-                    <th>Especie</th>
-                    <th>Característica destacada</th>
-                    <th>Alimentación</th>
-                </tr>
-            </thead>
+                        <source src="videos/rollingas.mp4"
+                                type="video/mp4">
 
-            <tbody>
-                <tr>
-                    <td>Delfín nariz de botella</td>
-                    <td>Muy inteligente, sociable y conocido por sus complejas interacciones sociales.</td>
-                    <td>Peces y calamares.</td>
-                </tr>
+                        Tu navegador no permite reproducir este video.
 
-                <tr>
-                    <td>Peces y calamares.</td>
-                    <td>Es el miembro más grande de la familia de los delfines y posee estrategias de caza grupales.</td>
-                    <td>Peces, focas y otros animales marinos.</td>
-                </tr>
-            </tbody>
-        </table>
+                    </video>
 
-        <p>
-            <a href="index.html">← Volver al inicio</a>
-        </p>
-    </article>
-</main>
+                    <figcaption>
+                        Contenido audiovisual para Las Rollingas de Pusuquí.
+                    </figcaption>
+                </figure>
 
+                <figure>
+                    <video controls preload="metadata"
+                           poster="img/archivo-historico.jpg">
+
+                        <source src="videos/archivo-historico.mp4"
+                                type="video/mp4">
+
+                        Tu navegador no permite reproducir este video.
+
+                    </video>
+
+                    <figcaption>
+                        Grabación y edición de contenido institucional.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="experiencia-inicio">
+
+            <h2>Las ideas también se cuentan visualmente</h2>
+
+            <p>
+                Cada fotografía y producción audiovisual representa
+                una oportunidad para comunicar, experimentar y
+                desarrollar nuevas formas de conectar con las personas.
+            </p>
+
+            <a href="contacto.html" class="boton">
+                Conectemos
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
     <footer>
-        <p>&copy; 2026 Ruth. Todos los derechos reservados</p>
-        <p>Última actualización: <time datetime="[aaaa-mm-dd]">[fecha de
-        hoy]</time></p>
+        <p>&copy; 2026 Ruth Mantilla. Todos los derechos reservados.</p>
+        <p>Portafolio profesional | Negocios Digitales</p>
     </footer>
-    
+
 </body>
 </html>
-

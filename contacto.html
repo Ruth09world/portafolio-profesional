@@ -1,70 +1,189 @@
 <!DOCTYPE html>
 <html lang="es">
-    <!---Esto es un comentario-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Blog personal sobre datos curiosos">
-    <title>Contacto</title>
+
+    <meta name="description"
+        content="Contacta con Ruth Mantilla para propuestas, colaboraciones y proyectos digitales.">
+
+    <meta name="author" content="Ruth Mantilla">
+
+    <title>Contacto | Ruth Mantilla</title>
+
     <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
+
+    <!-- ENCABEZADO -->
     <header>
-        <h1>Blog de Ruth </h1>
-        <p>Hola!! acompáñame a conocer más sobre el mundo en que vivimos sin dejar de divertirse</p>
-        <nav>
+        <h1>Ruth Mantilla</h1>
+        <p>Marketing Digital | Creación de Contenido | Comunicación</p>
+
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="articulo-1.html">Artículo 1</a></li>
-                <li><a href="articulo-2.html">Artículo 2</a></li>
-                <li><a href="sobre-mi.html">Sobre mi</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="articulo-1.html">Proyectos</a></li>
+                <li><a href="articulo-2.html">Multimedia</a></li>
+                <li>
+                    <a href="contacto.html" class="activo"
+                       aria-current="page">Contacto</a>
+                </li>
             </ul>
         </nav>
     </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
-    <h2>Contacto</h2>
 
-    <p>¿Tienes una pregunta o una propuesta? Escríbeme.</p>
+        <section class="experiencia-inicio">
 
-    <form>
-        <p>
-            <label for="nombre">Nombre:</label><br>
-            <input type="text" id="nombre" name="nombre" required>
-        </p>
+            <p class="etiqueta">HABLEMOS DE NUEVAS IDEAS</p>
 
-        <p>
-            <label for="correo">Correo electrónico:</label><br>
-            <input type="email" id="correo" name="correo" required>
-        </p>
+            <h2>Conectemos y creemos algo juntos.</h2>
 
-        <p>
-            <label for="asunto">Asunto:</label><br>
-            <select id="asunto" name="asunto">
-                <option>Consulta</option>
-                <option>Colaboración</option>
-                <option>Otro</option>
-            </select>
-        </p>
+            <p>
+                ¿Tienes un proyecto, una propuesta de colaboración
+                o una idea que te gustaría desarrollar?
+            </p>
 
-        <p>
-            <label for="mensaje">Mensaje:</label><br>
-            <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
-        </p>
+            <p>
+                Me interesa conocer nuevas oportunidades,
+                colaborar con marcas y participar en proyectos
+                donde la creatividad y la tecnología se conviertan
+                en soluciones de valor.
+            </p>
 
-        <p>
-            <button type="submit">Enviar</button>
-        </p>
-    </form>
-</main>
+        </section>
 
+
+        <!-- CONTACTO Y FORMULARIO -->
+    <section class="contacto-layout">
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <div class="contacto-informacion">
+
+            <div class="contacto-intro">
+                <p class="etiqueta">CONTACTO DIRECTO</p>
+
+                <h3>Hagamos que las ideas sucedan.</h3>
+
+                <p>
+                    Me encanta conocer nuevas propuestas,
+                    conectar con personas creativas y participar
+                    en proyectos que aporten valor.
+                </p>
+            </div>
+
+            <div class="contacto-tarjetas">
+
+                <article class="contacto-card">
+                    <span class="contacto-icono">✉</span>
+
+                    <div>
+                        <h4>Conversemos</h4>
+                        <p>
+                            Cuéntame sobre tu proyecto o propuesta
+                            mediante el formulario.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="contacto-card">
+                    <span class="contacto-icono">✦</span>
+
+                    <div>
+                        <h4>Colaboraciones</h4>
+                        <p>
+                            Abierta a proyectos con marcas,
+                            artistas y organizaciones.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="contacto-card">
+                    <span class="contacto-icono">⌖</span>
+
+                    <div>
+                        <h4>Ubicación</h4>
+                        <p>Quito, Ecuador.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORMULARIO -->
+        <form class="formulario-contacto">
+
+            <p class="etiqueta">ESTOY PARA ESCUCHARTE</p>
+
+            <h3>Envíame un mensaje</h3>
+
+            <div class="campo-formulario">
+                <label for="nombre">Nombre completo</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Escribe tu nombre"
+                    required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="correo">Correo electrónico</label>
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="nombre@correo.com"
+                    required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="asunto">Motivo del contacto</label>
+
+                <select id="asunto" name="asunto" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="colaboracion">Colaboración</option>
+                    <option value="proyecto">Proyecto profesional</option>
+                    <option value="trabajo">Oportunidad laboral</option>
+                    <option value="consulta">Consulta</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="mensaje">Tu mensaje</label>
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    placeholder="Cuéntame sobre tu propuesta..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="boton">
+                Enviar mensaje →
+            </button>
+
+        </form>
+
+    </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
     <footer>
-        <p>&copy; 2026 Ruth. Todos los derechos reservados</p>
-        <p>Última actualización: <time datetime="[aaaa-mm-dd]">[fecha de
-        hoy]</time></p>
+        <p>&copy; 2026 Ruth Mantilla. Todos los derechos reservados.</p>
+        <p>Portafolio profesional | Negocios Digitales</p>
     </footer>
-    
+
 </body>
 </html>
-
