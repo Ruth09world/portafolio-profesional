@@ -436,3 +436,80 @@ tbody tr:hover{
         padding: 1.5rem;
     }
 }
+/* RADIO BUTTONS Y CHECKBOXES */
+
+.grupo-opciones {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    background-color: #F7FBF6;
+    padding: 1rem;
+    margin: 1.5rem 0;
+    min-width: 0;
+}
+
+.grupo-opciones legend {
+    font-weight: 600;
+    color: var(--color-primario-oscuro);
+    padding: 0 0.5rem;
+}
+
+.grupo-opciones label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin: 0.6rem 0;
+    cursor: pointer;
+}
+
+.grupo-opciones input[type="radio"],
+.grupo-opciones input[type="checkbox"] {
+    accent-color: var(--color-primario-oscuro);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+
+/* VENTANA MODAL */
+
+.modal-validacion {
+    width: 90%;
+    max-width: 450px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    border-top: 6px solid var(--color-primario);
+    border-radius: var(--radio);
+    padding: 2rem;
+    box-shadow: var(--sombra-fuerte);
+    font-family: var(--fuente-texto);
+}
+
+.modal-validacion::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+.modal-validacion h3 {
+    color: var(--color-primario-oscuro);
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.modal-validacion ul {
+    padding-left: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.modal-validacion li {
+    margin-bottom: 0.5rem;
+}
+
+.modal-validacion .boton {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: var(--fuente-texto);
+    background-color: var(--color-primario-oscuro);
+}

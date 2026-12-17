@@ -126,7 +126,7 @@
 
 
         <!-- FORMULARIO -->
-        <form class="formulario-contacto">
+        <form class="formulario-contacto" id="formularioContacto" novalidate>
 
             <p class="etiqueta">ESTOY PARA ESCUCHARTE</p>
 
@@ -152,19 +152,55 @@
                     required>
             </div>
 
-            <div class="campo-formulario">
-                <label for="asunto">Motivo del contacto</label>
+<!-- RADIO BUTTONS -->
+<fieldset class="grupo-opciones">
+    <legend>Motivo del contacto</legend>
 
-                <select id="asunto" name="asunto" required>
-                    <option value="">Selecciona una opción</option>
-                    <option value="colaboracion">Colaboración</option>
-                    <option value="proyecto">Proyecto profesional</option>
-                    <option value="trabajo">Oportunidad laboral</option>
-                    <option value="consulta">Consulta</option>
-                    <option value="otro">Otro</option>
-                </select>
-            </div>
+    <label>
+        <input type="radio" name="asunto" value="colaboracion">
+        Colaboración
+    </label>
 
+    <label>
+        <input type="radio" name="asunto" value="proyecto">
+        Proyecto profesional
+    </label>
+
+    <label>
+        <input type="radio" name="asunto" value="trabajo">
+        Oportunidad laboral
+    </label>
+
+    <label>
+        <input type="radio" name="asunto" value="consulta">
+        Consulta general
+    </label>
+</fieldset>
+
+<!-- CHECKBOXES -->
+<fieldset class="grupo-opciones">
+    <legend>Áreas de interés (mínimo dos)</legend>
+
+    <label>
+        <input type="checkbox" name="intereses" value="marketing">
+        Marketing digital
+    </label>
+
+    <label>
+        <input type="checkbox" name="intereses" value="web">
+        Diseño de páginas web
+    </label>
+
+    <label>
+        <input type="checkbox" name="intereses" value="redes">
+        Gestión de redes sociales
+    </label>
+
+    <label>
+        <input type="checkbox" name="intereses" value="contenido">
+        Creación de contenido
+    </label>
+</fieldset>
             <div class="campo-formulario">
                 <label for="mensaje">Tu mensaje</label>
                 <textarea
@@ -191,6 +227,20 @@
         <p>&copy; 2026 Ruth Mantilla. Todos los derechos reservados.</p>
         <p>Portafolio profesional | Negocios Digitales</p>
     </footer>
+    <!-- MODAL DE VALIDACIÓN -->
+    <dialog id="modalValidacion" class="modal-validacion">
 
+    <h3 id="tituloModal">Aviso</h3>
+
+    <ul id="listaErrores"></ul>
+
+    <button type="button" id="cerrarModal" class="boton">
+        Aceptar
+    </button>
+
+</dialog>
+
+<!-- JAVASCRIPT -->
+<script src="js/validacion.js"></script>
 </body>
 </html>
